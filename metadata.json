@@ -1,0 +1,6 @@
+{
+  "name": "نظام الإجازات والتمام الإداري",
+  "description": "نظام إداري متكامل لمتابعة إجازات الأفراد وكشف التمام اليومي بمسار اعتماد رباعي المستويات ودعم سوبابيس ووضع التجربة السريعة.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
